@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Setup guide
+    url: https://github.com/diodiogod/bsp-d11-full-controls/blob/main/docs/WIZARD_GUIDE.md
+    about: Read the setup steps and recovery limits before changing controller firmware.

@@ -1,0 +1,32 @@
+name: Bug or setup problem
+description: Report a problem with the app, inputs or a supported setup.
+body:
+  - type: markdown
+    attributes:
+      value: "Share redacted details only. Do not upload firmware, snapshot ZIPs, Bluetooth addresses, unit records or signing keys. If an installation fails, keep the controller's current state and report the last phase; do not repeatedly flash or reset it."
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Controller and phone
+      description: Controller model, known firmware version, phone model, Android version, Bluetooth mode and chosen app path. Unknown details are fine; opening the controller is unnecessary.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What were you doing, what did you expect, and what actually happened? Say whether this is physical native input or the Shizuku helper.
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Redacted app report
+      description: Optional. Use Help → Copy a redacted setup report. Review it before posting; remove any remaining identifying details.

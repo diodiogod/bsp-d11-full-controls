@@ -1,0 +1,25 @@
+name: Compatibility result
+description: Share what worked on your controller and phone.
+body:
+  - type: markdown
+    attributes:
+      value: "Report only what you actually tested. No firmware or backup attachments are needed. A matching firmware label alone does not establish a compatible hardware revision."
+  - type: textarea
+    id: setup
+    attributes:
+      label: Your setup
+      description: Controller model, known original firmware, phone and Android version, app version, Bluetooth mode and no-flash/native route. Do not include a Bluetooth address.
+    validations:
+      required: true
+  - type: textarea
+    id: results
+    attributes:
+      label: What did you test?
+      description: Ordinary controls, M1, M2, T, +, gradual triggers and actual vibration separately. Include emulator/app version and whether you played or only used an input tester. For native tests, say whether the helper was stopped.
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: Problems or things not tested
+      description: Leave unknown results as unknown. Do not perform a firmware write just to fill in this form.

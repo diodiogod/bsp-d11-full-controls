@@ -1,0 +1,144 @@
+{
+  "schema": "bsp_d11_release_validation_summary_v1",
+  "prepared_local_date": "2026-12-01",
+  "publication_status": "v0.1.0 source and signed APK release",
+  "payloads_included": false,
+  "installer_included": true,
+  "buildable_source_included": true,
+  "test_setup": {
+    "controller_model": "BSP-D11",
+    "physical_units_tested": 1,
+    "starting_firmware_identity": "3.13",
+    "manufacturer_string": "ShanWan BM-769",
+    "hardware_revision_independently_verified": false,
+    "phone_model": "Samsung Galaxy Z Fold7 SM-F966B",
+    "android_api": 36,
+    "native_mode": "RB + HOME, blue/cyan Bluetooth personality"
+  },
+  "physical_result": {
+    "evidence_kind": "owner confirmation in conversation; no new raw event trace",
+    "native_bluetooth_operation": true,
+    "four_extra_controls_work": true,
+    "gradual_L2_R2_input": true,
+    "physical_rumble": true,
+    "bridge_stopped": "owner affirmed the combined test question",
+    "specific_physical_android_keycodes_logged": false,
+    "numerical_physical_trigger_ranges_logged": false,
+    "motor_stop_separately_reported": false,
+    "emulator_native_use_tested": true,
+    "emulator_results": {
+      "DuckStation": "user-confirmed working",
+      "RetroArch": "user-confirmed working"
+    },
+    "emulator_versions_games_and_exhaustive_hotkey_details_supplied": false,
+    "per_emulator_rumble_details_supplied": false,
+    "fresh_postflash_image_checksum_report_supplied": false
+  },
+  "intended_extra_android_inputs": {
+    "M1": "KEYCODE_BUTTON_C",
+    "M2": "KEYCODE_BUTTON_Z",
+    "T": "KEYCODE_BUTTON_1",
+    "+": "KEYCODE_BUTTON_2"
+  },
+  "android_virtual_interface": {
+    "descriptor_sha256": "11a1e2103c6a539e041c4b2a6a0558e576bd767f7361b4930227f7e55225d6f2",
+    "descriptor_bytes": 227,
+    "compatibility_vid": "045e",
+    "compatibility_pid": "0b05",
+    "physical_controller_connected_by_lab": false,
+    "input_devices": 1,
+    "ordinary_key_pairs": 13,
+    "extra_android_inputs": [
+      "BUTTON_C",
+      "BUTTON_Z",
+      "BUTTON_1",
+      "BUTTON_2"
+    ],
+    "simultaneous_A_and_all_extras": true,
+    "all_four_stick_axes_full_scale": true,
+    "distinct_trigger_levels": [
+      6,
+      6
+    ],
+    "kernel_nonzero_rumble_and_later_stop": true
+  },
+  "offline_firmware": {
+    "all_six_reports_pass": true,
+    "all_six_bound_to_same_private_candidate": true,
+    "private_candidate_and_apk_hashes_omitted_from_preview": true,
+    "native_input_oracle_cases": 4129,
+    "native_action_scope_cases": 1224,
+    "native_idle_activity_cases": 26,
+    "native_dispatch_comparisons": 320,
+    "native_pipeline_cases": 112,
+    "red_report_cases": 6144,
+    "red_dispatch_comparisons": 2400,
+    "red_pipeline_cases": 112,
+    "startup_branches": 2,
+    "sdp_serves_exact_tested_descriptor": true,
+    "stock_rumble_and_later_stop_executed": true,
+    "normal_application_bytes": 195340,
+    "reviewed_changed_raw_bytes": 2361,
+    "radio_gpio_and_some_hardware_behavior_modeled": true
+  },
+  "private_updater_offline": {
+    "transfer_assertions": 586451,
+    "identity_read_assertions": 5795,
+    "entry_gate_assertions": 1454,
+    "image_policy_assertions": 212,
+    "native_loader_replays": 3,
+    "commands_per_replay": 1147,
+    "readback_checks_per_replay": 48,
+    "block_bytes": 4096,
+    "packet_limit_in_replay": 190,
+    "restore_paths": "recognized reachable exact-unit application only"
+  },
+  "reusable_offline_patcher": {
+    "implemented": true,
+    "tests_run": 26,
+    "skipped": 0,
+    "clean_source_tests_pass": true,
+    "known_working_payload_reproduced": true,
+    "synthetic_record_sets_preserved": 32,
+    "unsupported_application_mutations_rejected": 160,
+    "additional_physical_hardware_testing_claimed": false,
+    "firmware_write_capability": false,
+    "source_in_repository": true
+  },
+  "guided_android_wizard": {
+    "built_locally": true,
+    "version": "0.1.0",
+    "profile_sha256": "b55128d1c417c7fa0607ef2d85569d133085cb8b58a7c001ad67f9217cac902f",
+    "core_checks": 470,
+    "input_vectors": 212,
+    "accepted_snapshots": 34,
+    "rejected_inputs": 177,
+    "transfer_assertions": 580713,
+    "entry_checks": 1454,
+    "snapshot_checks": 440146,
+    "frozen_checkpoint_compatibility_pass": true,
+    "native_install_restore_packet_replays_pass": true,
+    "full_firmware_or_owner_records_in_apk": false,
+    "install_restore_capability_behind_final_confirmation": true,
+    "phone_workflow_runtime_tested": false,
+    "new_hardware_write_performed_for_build": false,
+    "phone_UI_positive_owner_feedback": true,
+    "full_phone_workflow_runtime_verified": false,
+    "standalone_public_source_build_pass": true,
+    "apk_provided_as_release_asset": true
+  },
+  "recovery": {
+    "earlier_healthy_canary_to_factory_round_trip_physically_demonstrated": true,
+    "native_to_previous_or_factory_round_trips_physically_reported": false,
+    "independent_failed_boot_recovery_verified": false,
+    "reset_button_rollback_verified": false,
+    "dual_bank_rollback_verified": false
+  },
+  "remaining": [
+    "Exhaustive emulator hotkey coverage and per-emulator rumble details",
+    "Physical motor stop/details and long-session idle/reconnect observations",
+    "Other units, revisions, phones and platforms",
+    "Independent recovery when the application cannot boot",
+    "Detailed permission flows, unattended backup/bridge and generalized wizard physical install/restore acceptance"
+  ]
+}
