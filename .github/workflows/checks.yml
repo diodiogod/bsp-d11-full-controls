@@ -1,6 +1,7 @@
 name: Source checks
 on:
   push:
+    branches: [main]
   pull_request:
 permissions:
   contents: read
@@ -22,6 +23,9 @@ jobs:
       - name: Offline host tests with synthetic data
         run: python scripts/test.py
       - name: Install pinned Android SDK components
-        run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
+        uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
+        with:
+          packages: 'platforms;android-35 build-tools;35.0.0'
+          log-accepted-android-sdk-licenses: false
       - name: Build unsigned APK from public source
         run: python scripts/build_apk.py
